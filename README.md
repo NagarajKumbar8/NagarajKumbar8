@@ -67,10 +67,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=NagarajKumbar8&label=PROFILE+VIEWS&style=flat&color=04AA6D)
 
 <p>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=NagarajKumbar8&theme=vue" height="160px"/>
-</p>
-
-<p>
 <img src="https://github-readme-stats.vercel.app/api?username=NagarajKumbar8&show_icons=true&hide_border=true" height="160px"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NagarajKumbar8&layout=compact&hide_border=true" height="160px"/>
 </p>
