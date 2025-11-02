@@ -1,7 +1,7 @@
 <h1 align="center">Hello <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> I'm Nagaraj Kumbar</h1>
 
 <p align="center">
-💻 <b>Automation Test Engineer | Java | Selenium | API Testing</b>
+💻 <b>Automation Test Engineer | Java | Selenium | TestNG | Rest Assured | BDD Cucumber | Mavan | Jenkins </b>
 </p>
 
 <p align="center">
